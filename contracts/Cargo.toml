@@ -1,6 +1,7 @@
 [package]
 name = "stellar-goal-vault"
 version = "0.1.0"
+authors = ["LawalRahman"]
 edition = "2021"
 
 [lib]
